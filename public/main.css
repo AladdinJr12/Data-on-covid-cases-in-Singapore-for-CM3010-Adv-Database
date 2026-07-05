@@ -1,0 +1,63 @@
+/*-----_________________css affecting multiple pages__________------*/
+.HomepageBody, .DataPage, .overallDataPage, .AllDataPage, .covidPhasesPage{
+    background-color: #b1f0f7cf;
+}
+
+/*-----Adjusting the data table used for datapage.ejs, overallDataPage.ejs and-----*/
+.DataTable{
+    width: 85%;
+    height: 100%;
+    border-collapse: collapse; /* Ensures borders are not doubled */
+}
+
+.DataTable td, .DataTable th {
+    border: 1px solid #000; /* Adds a black border around the cells */
+    text-align: center; /* Centers the text horizontally */
+    vertical-align: middle; /* Centers the text vertically */
+    padding-bottom: 3%; /* Adds padding inside the cells */
+    padding-top: 2%;
+    font-size: 100%;
+}
+
+/* The title for all of the data related pages + table labels */
+.pageTitle{
+    padding-top: 3%;
+    padding-bottom: 2%;
+    font-size: 190%;
+}
+
+
+/*-----------css for homepage.ejs--------------*/
+
+.TitleSect{
+    padding-top: 5%;
+    padding-bottom: 3%;
+    background-color: #abdcf1; 
+}
+
+.websiteMainHeader{
+    color: #0A5EB0;
+    font-weight: bolder;
+}
+
+.specificDataSubmissionBtn{
+    width: auto;
+    height: auto ;
+    /* refering to the text inside the button */
+    font-size: 140% !important; 
+    line-height: normal;
+    padding-top: 2% !important;
+    padding-bottom: 2% !important;
+}
+
+.covidPhaseBtn, .allDataBtn{
+    width: 25% ;
+    height: 150%;
+}
+
+
+.SpecificDataSect{
+    padding-bottom: 10%;
+}
+
+/*-----------end of css for homepage.ejs--------------*/
